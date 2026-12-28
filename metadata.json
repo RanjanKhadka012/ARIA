@@ -1,0 +1,6 @@
+{
+  "name": "ARIA",
+  "description": "Adaptive Responsive Intelligent Assistant for voice and text commands, tasks, reminders, calendar, email, and safe device actions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

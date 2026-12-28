@@ -1,0 +1,96 @@
+<resources>
+    <string name="app_name">ARIA</string>
+    <string name="app_subtitle">Adaptive Responsive Intelligent Assistant</string>
+
+    <!-- Navigation destinations -->
+    <string name="nav_chat">Chat</string>
+    <string name="nav_calendar">Calendar</string>
+    <string name="nav_tasks">Tasks</string>
+    <string name="nav_reminders">Reminders</string>
+    <string name="nav_history">History</string>
+    <string name="nav_apps">Apps</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Chat screen -->
+    <string name="chat_welcome_title">How can I help today?</string>
+    <string name="chat_welcome_body">Ask me using voice or text to manage tasks, schedule events, set reminders, draft emails, or open supported apps.</string>
+    <string name="chat_input_placeholder">Type a command or ask ARIA...</string>
+    <string name="chat_listening_label">Listening… speak your command</string>
+    <string name="chat_processing_label">ARIA is thinking…</string>
+    <string name="chat_fallback_banner">Primary server unreachable. Using hosted Gemini fallback.</string>
+    <string name="chat_mode_voice">Voice</string>
+    <string name="chat_mode_text">Text</string>
+    <string name="cd_mic_start">Start voice command</string>
+    <string name="cd_mic_stop">Stop listening</string>
+    <string name="cd_send_command">Send command</string>
+    <string name="cd_speak_toggle">Toggle spoken voice responses</string>
+
+    <!-- Tasks screen -->
+    <string name="tasks_title">Tasks</string>
+    <string name="tasks_subtitle">Tasks and assignments stored privately on this device.</string>
+    <string name="tasks_add">Add task</string>
+    <string name="tasks_daily_summary">Daily summary</string>
+    <string name="tasks_todo_tab">To do</string>
+    <string name="tasks_completed_tab">Completed</string>
+    <string name="tasks_mark_complete">Mark complete</string>
+    <string name="tasks_reopen">Reopen</string>
+    <string name="tasks_find_time">Find time</string>
+    <string name="tasks_empty_todo">No pending tasks. Add one or ask ARIA by voice.</string>
+    <string name="tasks_empty_completed">No completed tasks yet.</string>
+
+    <!-- Reminders screen -->
+    <string name="reminders_title">Reminders</string>
+    <string name="reminders_subtitle">Never miss what matters.</string>
+    <string name="reminders_add">New reminder</string>
+    <string name="reminders_reschedule">Reschedule</string>
+    <string name="reminders_delete">Delete</string>
+    <string name="reminders_dismiss">Dismiss</string>
+    <string name="reminders_empty">No upcoming reminders scheduled.</string>
+
+    <!-- Calendar screen -->
+    <string name="calendar_title">Calendar</string>
+    <string name="calendar_subtitle">Local schedule, Google Calendar &amp; device calendar.</string>
+    <string name="calendar_new_event">New event</string>
+    <string name="calendar_available_slots">Available time slots</string>
+    <string name="calendar_use_slot">Use slot</string>
+    <string name="calendar_connect_google">Connect Google Calendar</string>
+    <string name="calendar_connect_device">Sync device</string>
+    <string name="calendar_open_google">Open Google Calendar</string>
+    <string name="calendar_empty">No events scheduled for this day.</string>
+
+    <!-- History screen -->
+    <string name="history_title">Action History</string>
+    <string name="history_subtitle">Every action ARIA has run, newest first.</string>
+    <string name="history_undo">Undo last action</string>
+    <string name="history_search_hint">Search actions or commands…</string>
+    <string name="history_empty">No recorded actions yet.</string>
+
+    <!-- Settings screen -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_subtitle">Manage preferences, voice, integrations, AI model, and privacy.</string>
+
+    <!-- Confirmation dialogs -->
+    <string name="confirm_email_title">Confirm before sending</string>
+    <string name="confirm_email_subtitle">Sending email is a sensitive action. ARIA will not send without your approval.</string>
+    <string name="confirm_delete_title">Confirm deletion</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_confirm">Confirm</string>
+    <string name="action_edit_draft">Edit draft</string>
+    <string name="action_send_email">Send email</string>
+    <string name="action_keep">Keep</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_close">Close</string>
+    <string name="action_save">Save</string>
+
+    <!-- Quick Settings tile & app shortcuts -->
+    <string name="tile_aria_label">ARIA Voice</string>
+    <string name="shortcut_voice_short">Voice</string>
+    <string name="shortcut_voice_long">Start ARIA voice command</string>
+    <string name="shortcut_canvas_short">Assignments</string>
+    <string name="shortcut_canvas_long">Check Canvas assignments</string>
+    <string name="shortcut_task_short">New task</string>
+    <string name="shortcut_task_long">Create a new task</string>
+    <string name="widget_aria_desc">Next event, top tasks, and quick voice or chat access to ARIA</string>
+    <string name="cd_pick_photo">Analyze photo or screenshot with ARIA</string>
+    <string name="tasks_followups_tab">Follow-ups</string>
+</resources>
